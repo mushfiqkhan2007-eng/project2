@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .main {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+        }
+        .profile {
+            width: 340px;
+        }
+        .img1{
+            height: 50px;
+        }
+        .profile1 {
+            display: flex;
+            margin-bottom: 5px;
+        }
+        .profile2 {
+            font-size: 15px;
+            line-height: 20px;
+            margin-bottom: 5px;
+        }
+        .profile-name {
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .profile-id {
+            color: rgb(108, 119, 130);
+            font-size: 15px;
+            margin-left: 3px;
+        }
+        .profile3 {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            box-shadow: 0 0 5px rgb(162, 161, 161);
+            border-radius: 14px;
+            object-fit: contain;
+            overflow: hidden; /* Add this line! */
+        }
+        .gray {
+            height: 80px;
+            width: 100px;
+            background-color: rgb(195, 195, 195);
+            
+        }
+        .link {
+            margin-left: 10px;
+            flex: 1;
+        }
+        .sub1{
+            color: rgb(129, 128, 128);
+            margin-bottom: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="img-div">
+            <img class="img1" src="download.webp" alt="">
+        </div>
+        <div class="profile">
+            <div class="profile1">
+                <div class="profile-name">supersimple.dev</div>
+                <div class="profile-id">@SuperSimpleDev</div>
+            </div>
+            <div class="profile2">What is backend web development ? A complete overview. New video is up!</div>
+            <div class="profile3">
+                <div class="gray"></div>
+                <div class="link">
+                    <div class="sub1">youtube.com</div>
+                    <div class="sub2">Backend web development -a complete overview (2021)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

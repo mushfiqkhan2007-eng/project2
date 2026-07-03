@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    div{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      height: 3000px;
+      padding-left:405px ;
+    }
+    img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 1000px;
+      margin: 9px;
+    }
+    .pic {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      background-color: rgb(33, 35, 38);
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 90px;
+      
+      align-items: center;
+    }
+    .sub {
+      position: fixed;
+      left: 90px;
+      top: 0;
+      bottom: 0;
+      width: 315px;
+      background-color: rgb(48, 49, 54);
+    }
+    .info {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 32px;
+    }
+    .info1 {
+      color: white;
+    
+    }
+    .plus-sign {
+      color: rgb(138, 141, 145);
+      font-size: 22px;
+    }
+    .hastag {
+      padding: 20px 32px;
+    }
+    .tagged {
+      color: rgb(135, 135, 135) ;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="main">
+    <div class="pic">
+      <img src="cat.jpg" alt="" class="catpic">
+      <img src="cat2.jpg" alt="" class="catpic">
+      <img src="dog.jpg" alt="" class="catpic">
+    </div>
+    <div class="sub">
+      <div class="info">
+        <div class="info1">INFO</div>
+        <div class="plus-sign">+</div>
+      </div>
+      <div class="hastag">
+        <div class="tagged"># new-videos</div>
+        <div class="tagged"># updates</div>
+        <div class="tagged"># faq</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
